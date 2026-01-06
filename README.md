@@ -1,7 +1,6 @@
 ### 👋🏽 Hi there, I'm Angelos
 
- 🧑🏽‍🎓 Bachelor of Computer Science in Aristotle University of Thessaloniki   
- 👨🏽‍💻 Ongoing Thesis in Financial Analysis   
+ 🧑🏽‍🎓 Bachelor of Computer Science in Aristotle University of Thessaloniki
  ❗ 404: *Hobbies not found, too busy coding!*
 
 ### 💻 Tech Stack
