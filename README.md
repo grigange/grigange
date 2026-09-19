@@ -9,9 +9,6 @@
 ![GithubStreaks](https://github-readme-streak-stats.herokuapp.com/?user=grigange&theme=vision-friendly-dark&hide_border=true)<br/>
 ![GithubStats](https://github-readme-stats.vercel.app/api/top-langs/?username=grigange&theme=vision-friendly-dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-### 🏆 Github Trophies
-![](https://github-profile-trophy.vercel.app/?username=grigange&theme=juicyfresh&no-frame=false&no-bg=false&margin-w=15&margin-h=15&title=Commits,Joined2020,Experience,Repositories)
 ### 📬 Contact
 ###  [`📧 grigange@csd.auth.gr`](mailto:grigange@csd.auth.gr)
-![My Discord](https://discord-readme-badge.vercel.app/api?id=198740661074264064)
 
