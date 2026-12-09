@@ -1,14 +1,81 @@
-### 👋🏽 Hi there, I'm Angelos
+# Angelos Grigoriou
 
- 🧑🏽‍🎓 Bachelor of Computer Science in Aristotle University of Thessaloniki
- ❗ 404: *Hobbies not found, too busy coding!*
+Computer Science @ Aristotle University of Thessaloniki · Thessaloniki, Greece
 
-### 💻 Tech Stack
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 	  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)  ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)   ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=amber)  ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=purple)
-### 📊 Github Stats
-![GithubStreaks](https://github-readme-streak-stats.herokuapp.com/?user=grigange&theme=vision-friendly-dark&hide_border=true)<br/>
-![GithubStats](https://github-readme-stats.vercel.app/api/top-langs/?username=grigange&theme=vision-friendly-dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+Building local-first software, AI agent tooling, and [Memorinth](https://memorinth.app).
 
-### 📬 Contact
-###  [`📧 grigange@csd.auth.gr`](mailto:grigange@csd.auth.gr)
+---
 
+### Projects
+
+<table>
+<tr>
+<td colspan="3" align="center">
+<br>
+
+<a href="https://memorinth.app"><img src="https://memorinth.app/favicon.ico" width="44" height="44" alt="Memorinth" /></a>
+
+### [Memorinth](https://github.com/memorinth/memorinth)
+
+**Persistent memory for AI coding agents.**<br>
+<sub>A local-first Markdown workspace with a built-in MCP memory layer for AI agents.</sub>
+
+<img src="https://img.shields.io/badge/Rust-21262d?style=flat-square&logo=rust&logoColor=white" alt="Rust" />&nbsp;<img src="https://img.shields.io/badge/Tauri-21262d?style=flat-square&logo=tauri&logoColor=24C8DB" alt="Tauri" />&nbsp;<img src="https://img.shields.io/badge/MCP-21262d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />&nbsp;<img src="https://img.shields.io/badge/SQLite-21262d?style=flat-square&logo=sqlite&logoColor=5BA4E5" alt="SQLite" />
+
+Learn more at [**memorinth.app**](https://memorinth.app)&nbsp;↗
+
+<br>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<br>
+
+#### 📋&nbsp; [copilot-sprint-summary](https://github.com/grigange/copilot-sprint-summary)
+
+<sub>Automated sprint summaries and GitHub Copilot workflow tooling.</sub>
+
+<img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />&nbsp;<img src="https://img.shields.io/badge/GitHub_Copilot-21262d?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+
+<br>
+</td>
+<td width="33%" align="center" valign="top">
+<br>
+
+#### 🌱&nbsp; [happy-plant](https://github.com/grigange/happy-plant)
+
+<sub>ESP32 &amp; Raspberry Pi soil monitor with a 3D plant dashboard.</sub>
+
+<img src="https://img.shields.io/badge/ESP32-21262d?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" />&nbsp;<img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />&nbsp;<img src="https://img.shields.io/badge/Three.js-21262d?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+
+<br>
+</td>
+<td width="33%" align="center" valign="top">
+<br>
+
+#### 🌍&nbsp; [Quake](https://github.com/grigange/Quake)
+
+<sub>Real-time Android earthquake alerts from live USGS data.</sub>
+
+<img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />&nbsp;<img src="https://img.shields.io/badge/Android-21262d?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />&nbsp;<img src="https://img.shields.io/badge/Firebase-21262d?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+
+<br>
+</td>
+</tr>
+</table>
+
+---
+
+### Focus
+
+* **AI & Agent Tooling** — Persistent agent memory, MCP servers, and developer workflow automation.
+* **Desktop, Web & Mobile** — Rust, Tauri, TypeScript, React, Next.js, Node.js, React Native, Android.
+* **Systems & IoT** — SQLite (FTS5), Docker, MQTT, ESP32, Python, Java, and C#/.NET.
+
+---
+
+### Contact
+
+* **Personal:** [grigangelos@gmail.com](mailto:grigangelos@gmail.com)
+* **University:** [grigange@csd.auth.gr](mailto:grigange@csd.auth.gr)
+* **LinkedIn:** [angelos-grigoriou-54aa3b2b9](https://www.linkedin.com/in/angelos-grigoriou-54aa3b2b9)
