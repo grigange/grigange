@@ -8,15 +8,8 @@ Building local-first software, AI agent tooling, and [Memorinth](https://memorin
 
 ### Projects
 
-### <img src="https://memorinth.app/favicon.ico" width="26" height="26" align="absmiddle" alt="" />&nbsp; [Memorinth](https://github.com/memorinth/memorinth)
-
-**Persistent memory for AI coding agents.** A local-first Markdown workspace with a built-in MCP memory layer for AI agents. Learn more at **[memorinth.app](https://memorinth.app)**.
-
-<img src="https://img.shields.io/badge/Rust-21262d?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/Tauri-21262d?style=flat-square&logo=tauri&logoColor=24C8DB" alt="Tauri" /> <img src="https://img.shields.io/badge/MCP-21262d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/SQLite-21262d?style=flat-square&logo=sqlite&logoColor=5BA4E5" alt="SQLite" />
-
-* 📋&nbsp; **[copilot-sprint-summary](https://github.com/grigange/copilot-sprint-summary)** — Automated sprint summaries and GitHub Copilot workflow tooling.<br><img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/GitHub_Copilot-21262d?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-* 🌱&nbsp; **[happy-plant](https://github.com/grigange/happy-plant)** — ESP32 &amp; Raspberry Pi soil monitor with a 3D plant dashboard.<br><img src="https://img.shields.io/badge/ESP32-21262d?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" /> <img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Three.js-21262d?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-* 🌍&nbsp; **[Quake](https://github.com/grigange/Quake)** — Real-time Android earthquake alerts from live USGS data.<br><img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" /> <img src="https://img.shields.io/badge/Android-21262d?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" /> <img src="https://img.shields.io/badge/Firebase-21262d?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+<a href="https://memorinth.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/memorinth-dark.svg"><img src="assets/cards/memorinth-light.svg" alt="Memorinth: Persistent memory for AI coding agents" width="100%"></picture></a>
+<a href="https://github.com/grigange/copilot-sprint-summary"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/copilot-sprint-summary-dark.svg"><img src="assets/cards/copilot-sprint-summary-light.svg" alt="copilot-sprint-summary: Automated sprint summaries and GitHub Copilot workflow tooling" width="33.33%"></picture></a><a href="https://github.com/grigange/happy-plant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/happy-plant-dark.svg"><img src="assets/cards/happy-plant-light.svg" alt="happy-plant: ESP32 and Raspberry Pi soil monitor with a 3D plant dashboard" width="33.33%"></picture></a><a href="https://github.com/grigange/Quake"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quake-dark.svg"><img src="assets/cards/quake-light.svg" alt="Quake: Real-time Android earthquake alerts from live USGS data" width="33.33%"></picture></a>
 
 ---
 
